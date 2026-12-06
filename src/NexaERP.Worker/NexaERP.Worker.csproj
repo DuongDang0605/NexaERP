@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-NexaERP.Worker-8381d027-3ea4-4cd5-a50b-70dba8844a5f</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NexaERP.Business\NexaERP.Business.csproj" />
+    <ProjectReference Include="..\NexaERP.DataAccess\NexaERP.DataAccess.csproj" />
+  </ItemGroup>
+</Project>
