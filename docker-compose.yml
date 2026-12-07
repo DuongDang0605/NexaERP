@@ -1,4 +1,4 @@
-services:
+﻿services:
   sqlserver:
     image: mcr.microsoft.com/mssql/server:2022-latest
     container_name: nexaerp-sqlserver
@@ -7,7 +7,7 @@ services:
       MSSQL_SA_PASSWORD: "${SQL_SA_PASSWORD:-NexaERP@StrongPass123!}"
       MSSQL_PID: "Developer"
     ports:
-      - "1433:1433"
+      - "${SQL_PORT:-1433}:1433"
     volumes:
       - nexaerp_sql_data:/var/opt/mssql
     healthcheck:

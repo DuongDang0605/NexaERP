@@ -19,6 +19,12 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NexaERP.UnitTests", "tests\NexaERP.UnitTests\NexaERP.UnitTests.csproj", "{76EB61FB-7952-470F-BBB5-A529AA385910}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "infra", "infra", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		.env.example = .env.example
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -112,5 +118,8 @@ Global
 		{D18DAB12-EBA8-464F-A265-B4E36E3247B5} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{04729276-3B6C-444D-89B9-6D8B08C9D208} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{76EB61FB-7952-470F-BBB5-A529AA385910} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D42D3B50-A564-4076-834B-7031F8C1597A}
 	EndGlobalSection
 EndGlobal
